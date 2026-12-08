@@ -1,0 +1,8 @@
+# adaptive-traffic
+
+- Use type hints everywhere.
+- Prefer small pure functions.
+- Every module has tests.
+- No hardcoded paths or magic numbers. Read them from YAML config via the pydantic models in `src/traffic/utils/config.py`.
+- Keep perception, control, and simulation decoupled via clear interfaces. Those packages do not import each other's internals.
+- Never put safety-critical logic in the AI or decision layer. Signal safety and fallback belong in the controller interface.

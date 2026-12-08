@@ -1,0 +1,22 @@
+# Relative paths resolve from the project root (the parent of configs/).
+
+project_name: adaptive-traffic
+
+logging:
+  level: INFO
+  format: "%(asctime)s %(levelname)s [%(name)s] %(message)s"
+
+paths:
+  data_dir: data
+  outputs_dir: outputs
+  models_dir: models
+
+intersection:
+  id: harare-unconfigured
+  name: Unconfigured intersection
+  city: Harare
+  country: Zimbabwe
+  # Add approaches when a site is configured, for example:
+  # - id: northbound
+  #   name: Northbound
+  approaches: []

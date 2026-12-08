@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptive-traffic"
+version = "0.1.0"
+description = "AI adaptive traffic signal system for urban intersections in Harare, Zimbabwe."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ultralytics",
+    "opencv-python",
+    "supervision",
+    "numpy",
+    "pandas",
+    "pydantic>=2",
+    "pyyaml",
+    "pytest",
+    "typer",
+]
+
+[project.scripts]
+adaptive-traffic = "traffic.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
